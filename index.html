@@ -16,9 +16,8 @@
       color: #202124;
       max-width: 480px;
       margin: 0 auto;
-      padding-bottom: 32px;
+      padding-bottom: 36px;
     }
-    /* Top App Bar */
     .top-bar {
       display: flex;
       align-items: center;
@@ -30,9 +29,6 @@
       z-index: 10;
     }
     .top-left {
-      display: flex;
-      align-items: center;
-      gap: 20px;
       font-size: 20px;
       color: #5f6368;
     }
@@ -43,22 +39,18 @@
       font-size: 18px;
       color: #5f6368;
     }
-
-    /* Main Content Container */
     .container {
       padding: 0 16px;
     }
-
-    /* App Header */
     .app-header {
       display: flex;
       align-items: flex-start;
       gap: 18px;
-      margin-top: 8px;
+      margin-top: 6px;
     }
     .app-icon {
-      width: 76px;
-      height: 76px;
+      width: 78px;
+      height: 78px;
       border-radius: 18px;
       object-fit: cover;
       border: 1px solid #e8eaed;
@@ -81,8 +73,6 @@
       color: #5f6368;
       margin-top: 3px;
     }
-
-    /* Stats Row */
     .stats-row {
       display: flex;
       align-items: center;
@@ -113,8 +103,6 @@
       color: #5f6368;
       margin-top: 3px;
     }
-
-    /* Install Button (Play Store Blue) */
     .install-btn {
       display: block;
       width: 100%;
@@ -132,8 +120,6 @@
     .install-btn:active {
       background-color: #0842a0;
     }
-
-    /* Screenshots Gallery */
     .screenshots {
       display: flex;
       gap: 12px;
@@ -153,8 +139,6 @@
       border: 1px solid #e8eaed;
       flex-shrink: 0;
     }
-
-    /* About Section */
     .about-header {
       display: flex;
       align-items: center;
@@ -167,7 +151,7 @@
       color: #202124;
     }
     .about-header span {
-      font-size: 20px;
+      font-size: 22px;
       color: #5f6368;
     }
     .about-text {
@@ -188,11 +172,8 @@
 </head>
 <body>
 
-  <!-- Top Bar -->
   <div class="top-bar">
-    <div class="top-left">
-      <span>&#8592;</span>
-    </div>
+    <div class="top-left">&#8592;</div>
     <div class="top-right">
       <span>&#128269;</span>
       <span>&#8942;</span>
@@ -200,55 +181,50 @@
   </div>
 
   <div class="container">
-    <!-- App Icon + Details -->
     <div class="app-header">
-      <img src="https://via.placeholder.com/160" alt="App Icon" class="app-icon" />
+      <img src="APP_ICON_URL" alt="App Icon" class="app-icon" />
       <div>
-        <h1 class="app-title">Apna Original App</h1>
-        <div class="app-dev">Aapka Developer Naam</div>
+        <h1 class="app-title">My Card</h1>
+        <div class="app-dev">Developer / Company Naam</div>
         <div class="app-meta">Direct APK &bull; Official Release</div>
       </div>
     </div>
 
-    <!-- Stats Row -->
     <div class="stats-row">
       <div class="stat-item">
         <div class="stat-value">4.8 &#9733;</div>
-        <div class="stat-label">1.2K reviews</div>
+        <div class="stat-label">25K reviews</div>
       </div>
       <div class="stat-item">
-        <div class="stat-value">14 MB</div>
+        <div class="stat-value">3 MB</div>
         <div class="stat-label">APK Size</div>
       </div>
       <div class="stat-item">
-        <div class="stat-value">10K+</div>
+        <div class="stat-value">10M+</div>
         <div class="stat-label">Downloads</div>
       </div>
     </div>
 
-    <!-- Install / Download APK Button -->
     <a href="YOUR_APK_DIRECT_LINK" class="install-btn" download>
       Install
     </a>
 
-    <!-- Screenshots -->
     <div class="screenshots">
-      <img src="https://via.placeholder.com/310x560?text=Screen+1" alt="Screenshot 1" />
-      <img src="https://via.placeholder.com/310x560?text=Screen+2" alt="Screenshot 2" />
-      <img src="https://via.placeholder.com/310x560?text=Screen+3" alt="Screenshot 3" />
+      <img src="SCREEN_1_URL" alt="Screenshot 1" />
+      <img src="SCREEN_2_URL" alt="Screenshot 2" />
+      <img src="SCREEN_3_URL" alt="Screenshot 3" />
     </div>
 
-    <!-- About This App -->
     <div class="about-header">
       <h2>About this app</h2>
       <span>&#8250;</span>
     </div>
     <p class="about-text">
-      Yahan apne app ka asli description likhein ki yeh app kya kaam karta hai aur users ko isse kya fayda milega.
+      Yahan apne app ki poori jaankari likhein ki yeh app kya kaam karta hai aur users iska istemal kaise kar sakte hain.
     </p>
 
     <div class="install-note">
-      <strong>Note:</strong> Download hone ke baad `.apk` file par tap karein aur zaroorat pade to browser se "Install unknown apps" ki permission allow karein.
+      <strong>Note:</strong> Download ke baad `.apk` file par tap karein aur zaroorat pade to browser se "Install unknown apps" allow karein.
     </div>
   </div>
 
